@@ -26,4 +26,10 @@
 ![Screenshot 2025-01-13 at 9 59 05 PM](https://github.com/user-attachments/assets/05c9fa6d-9641-4523-8370-fcb43d0ffe34)
 
 * Select `Add .zip and create a hosted feature layer` (the "hosted feature layer" is a web-based dataset that stores spatial data and its associated attributes)
+![Screenshot 2025-01-13 at 10 01 10 PM](https://github.com/user-attachments/assets/8ad0af2e-9816-4785-b268-02c29c6f2f2a)
 
+## 04. Open the dataset
+
+* Select 
+
+![Screenshot 2025-01-13 at 10 03 07 PM](https://github.com/user-attachments/assets/1aa5c3fb-1770-4c29-aaff-d6ab1ef7284b)
