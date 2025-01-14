@@ -18,6 +18,12 @@
 
 ## 03. Uploading the dataset to ArcGIS Online
 
-*Content -> My content -> +New Item and 
+* Content -> My content -> `+ New Item`
+
 ![Screenshot 2025-01-13 at 9 56 30 PM](https://github.com/user-attachments/assets/900f812e-9988-4c24-a68b-ec0a6829abe8)
+
+* Drag and drop the .zip file.
+![Screenshot 2025-01-13 at 9 59 05 PM](https://github.com/user-attachments/assets/05c9fa6d-9641-4523-8370-fcb43d0ffe34)
+
+* Select `Add .zip and create a hosted feature layer` (the "hosted feature layer" is a web-based dataset that stores spatial data and its associated attributes)
 
