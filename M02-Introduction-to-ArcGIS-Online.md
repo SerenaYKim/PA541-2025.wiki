@@ -28,8 +28,17 @@
 * Select `Add .zip and create a hosted feature layer` (the "hosted feature layer" is a web-based dataset that stores spatial data and its associated attributes)
 ![Screenshot 2025-01-13 at 10 01 10 PM](https://github.com/user-attachments/assets/8ad0af2e-9816-4785-b268-02c29c6f2f2a)
 
-## 04. Open the dataset
+## 04. Open and visualize the dataset
 
-* Select 
+* Select `Open in Map Viewer Classic with full editing control`
 
 ![Screenshot 2025-01-13 at 10 03 07 PM](https://github.com/user-attachments/assets/1aa5c3fb-1770-4c29-aaff-d6ab1ef7284b)
+
+* Choose `TYPE` as the attribute to show. 
+![Screenshot 2025-01-13 at 10 04 45 PM](https://github.com/user-attachments/assets/b9ffe3ac-9afe-4aa8-b767-d377e42e9d98)
+
+* Save the map
+![Screenshot 2025-01-13 at 10 12 25 PM](https://github.com/user-attachments/assets/0766d172-526a-451b-92c1-9884a2fdeb20)
+
+* To find the saved map, Home > Content
+![Screenshot 2025-01-13 at 10 15 08 PM](https://github.com/user-attachments/assets/0c2f1fac-1201-4786-9ee5-5ed2d53e75c7)
