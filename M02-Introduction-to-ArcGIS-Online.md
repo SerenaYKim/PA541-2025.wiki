@@ -45,3 +45,17 @@
 * To find the saved map, Home > Content
 
 ![Screenshot 2025-01-13 at 10 15 08 PM](https://github.com/user-attachments/assets/0c2f1fac-1201-4786-9ee5-5ed2d53e75c7)
+
+## 05. Export the map in HTML format (for sharing)
+
+* Click `Share` at the top of the map. Ensure "Everyone (public)" is selected for sharing. And then click "Embed In Website"
+
+![Screenshot 2025-01-15 at 11 33 28 AM](https://github.com/user-attachments/assets/7a3eee2a-cb52-41ad-8374-8c6c4a58da65)
+
+* You can choose what components you want to include in your map. "Zoom Control" and "Legend" are necessary. Other components can be added. 
+![Screenshot 2025-01-15 at 11 34 01 AM](https://github.com/user-attachments/assets/2d042ac7-61d6-435f-9127-380d3b01ede2)
+
+* Important! "Copy and paste HTML to embed in website" Select "COPY" before "Done"
+
+
+
